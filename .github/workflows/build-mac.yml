@@ -1,0 +1,37 @@
+name: Build macOS App
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-mac:
+    runs-on: macos-latest
+    steps:
+      - name: Dosyaları al
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bağımlılıkları yükle
+        run: |
+          python -m pip install --upgrade pip
+          pip install PyQt5 pyinstaller
+
+      - name: .app oluştur
+        run: |
+          pyinstaller --windowed --noconfirm --name "YilbasiAgaci" yilbasi_agaci.py
+
+      - name: macOS uyumlu zip paketle
+        run: |
+          ditto -c -k --keepParent dist/YilbasiAgaci.app YilbasiAgaci-mac.zip
+
+      - name: Çıktıyı yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: YilbasiAgaci-mac
+          path: YilbasiAgaci-mac.zip
