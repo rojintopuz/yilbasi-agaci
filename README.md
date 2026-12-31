@@ -23,7 +23,7 @@ Python ya da başka bir şey kurmana gerek yok. iPad'de ve telefonda çalışmaz
 
 1. `YilbasiAgaci-Mac.zip` dosyasını indir ve çift tıklayarak aç. Zip'i Windows'ta açıp Mac'e taşıma, uygulama çalışmayabilir.
 2. Çıkan `YilbasiAgaci.app` dosyasını **Uygulamalar** klasörüne taşı ve çift tıkla.
-3. Mac uygulamayı engellerse uyarıyı kapat. **Sistem Ayarları → Gizlilik ve Güvenlik** bölümünde aşağı in ve **Yine de Aç**'a bas. Bu düğme, uygulamayı açmayı denedikten sonra yaklaşık bir saat görünür.
+3. Mac uygulamayı engellerse uyarıda **Bitti** (Done) düğmesine bas. Mavi **Çöp Sepeti'ne Taşı** (Move to Trash) düğmesine basma, uygulama silinir. Sonra **Sistem Ayarları → Gizlilik ve Güvenlik** bölümünde aşağı in ve **Yine de Aç**'a bas. Bu düğme, uygulamayı açmayı denedikten sonra yaklaşık bir saat görünür.
 4. Ağaç ekranın sağ altında çıkar. Dock'ta simgesi olmaz, menü çubuğunda küçük bir ağaç simgesi görünür.
 
 Uyarıların nedeni, uygulamanın ücretli bir geliştirici sertifikasıyla imzalanmamış olması.
